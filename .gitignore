@@ -1,0 +1,12 @@
+.godot/
+arquivo-local/
+builds/
+entrega/
+*.exe
+*.pck
+*.zip
+*.import
+.~lock.*
+~$*
+.DS_Store
+Thumbs.db
