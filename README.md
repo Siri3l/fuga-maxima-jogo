@@ -45,7 +45,6 @@ Também foram conferidas as telas renderizadas no Godot. O projeto executa em Go
 - scripts/ contém a lógica do jogo, dos inimigos, dos mapas e do steering.
 - scenes/ contém a cena principal.
 - tests/ contém as verificações automatizadas.
-- docs/relatorio/ contém o relatório em Word e PDF.
 - docs/apresentacao/ contém os slides.
 - docs/imagens/ contém as capturas do jogo.
 
@@ -57,7 +56,6 @@ godot --headless --path . --script res://tests/run.gd
 Repositório público — https://github.com/Siri3l/fuga-maxima-jogo
 
 - [Relatório em PDF](docs/relatorio/Relatorio.pdf)
-- [Relatório editável em Word](docs/relatorio/Relatorio.docx)
 - [Apresentação](docs/apresentacao/Apresentacao.pptx)
 
 ![Pátio de Triagem](docs/imagens/tela-1.png)
